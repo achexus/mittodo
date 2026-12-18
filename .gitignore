@@ -1,33 +1,8 @@
-# Derleme Çıktıları ve Executable Dosyalar (Windows/C)
-*.exe
-*.out
-*.o
-*.obj
-*.dll
-*.lib
-*.a
-
-# Derleme Klasörleri
-bin/
-build/
-out/
-Debug/
-Release/
-x64/
-x86/
-
-# IDE ve Editör Klasörleri
-.vscode/
-.idea/
-*.suo
-*.user
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+.vs/
 *.sln
-cmake-build-*/
+*.VC.db
 
-# Log ve Hata Dosyaları
-*.log
-*.err
-
-# İşletim Sistemi Geçici Dosyaları
-.DS_Store
-Thumbs.db
